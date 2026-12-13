@@ -145,3 +145,19 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 ## 🔑 Keywords / কিওয়ার্ড
 
 `easycvbd` · `easy cv bd` · `cv maker bangladesh` · `bangla cv maker` · `interview questions bangladesh` · `legal document format bangla` · `free online tools bd` · `সিভি মেকার` · `ইন্টারভিউ প্রশ্ন` · `আইনি ডকুমেন্ট ফরম্যাট`
+
+
+## 🛠️ Online Tools — Batch 2 / অনলাইন টুলস — ব্যাচ ২
+
+| Tool | টুল | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🤖 AI Image Creator | AI ছবি তৈরি | https://github.com/easycvbd/ai-image-creator | https://easycvbd.com/tools/image_creator.php |
+| 🪪 BD NID OCR Extractor | এনআইডি OCR ডাটা এক্সট্রাক্টর | https://github.com/easycvbd/bd-nid-ocr-extractor | https://easycvbd.com/tools/bd-nid-ocr-data.php |
+| ✍️ Biography Word Counter | বায়োগ্রাফি ওয়ার্ড কাউন্টার | https://github.com/easycvbd/biography-word-counter | https://easycvbd.com/tools/biography-word-counter.php |
+| 🧾 Cash Memo Maker | ক্যাশ মেমো মেকার | https://github.com/easycvbd/cash-memo-maker | https://easycvbd.com/tools/cash-memo-maker.php |
+| 🎓 CGPA to Percentage Calculator | CGPA থেকে পার্সেন্টেজ | https://github.com/easycvbd/cgpa-to-percentage-calculator | https://easycvbd.com/tools/cgpa-to-percentage.php |
+| 🇧🇩 Freedom Fighter Quota Checker | মুক্তিযোদ্ধা কোটা চেকার | https://github.com/easycvbd/freedom-fighter-quota-checker | https://easycvbd.com/tools/freedom-fighter-quota.php |
+| 🪪 ID Card to PDF | আইডি কার্ড টু PDF | https://github.com/easycvbd/id-card-to-pdf | https://easycvbd.com/tools/id-card-to-pdf.php |
+| 🖼️ Image Background Remover | ছবির ব্যাকগ্রাউন্ড রিমুভার | https://github.com/easycvbd/image-background-remover | https://easycvbd.com/tools/image-bg-remover.php |
+| 📄 Image to PDF Converter | ছবি থেকে PDF | https://github.com/easycvbd/image-to-pdf-converter | https://easycvbd.com/tools/image-to-pdf.php |
+| 🧾 Invoice Generator Bangladesh | ইনভয়েস জেনারেটর | https://github.com/easycvbd/invoice-generator-bangladesh | https://easycvbd.com/tools/invoice-generator.php |
