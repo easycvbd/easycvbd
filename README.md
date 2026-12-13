@@ -235,3 +235,19 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 | 📦 Warehouse Interview Questions | ওয়্যারহাউস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/warehouse-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/warehouse-interview-questions.php |
 | 🛠️ Technician Interview Questions | টেকনিশিয়ান ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/technician-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/technician-interview-questions.php |
 | 🗂️ Assistant Interview Questions | অ্যাসিস্ট্যান্ট ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/assistant-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/assistant-interview-questions.php |
+
+
+## 🎤 Interview Questions — Batch 4 / ইন্টারভিউ প্রশ্ন — ব্যাচ ৪
+
+| Category | ক্যাটাগরি | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🧾 Procurement Interview Questions | প্রকিউরমেন্ট ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/procurement-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/procurement-interview-questions.php |
+| 🧵 Textile Interview Questions | টেক্সটাইল ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/textile-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/textile-engineering-interview-questions.php |
+| ⚙️ Operator Interview Questions | অপারেটর ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/operator-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/operator-interview-questions.php |
+| 🔗 Supply Chain Interview Questions | সাপ্লাই চেইন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/supply-chain-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/supply-chain-logistics-interview-questions.php |
+| 📱 Digital Marketing Interview Questions | ডিজিটাল মার্কেটিং ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/digital-marketing-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/digital-marketing-interview-questions.php |
+| 🦺 Safety Officer Interview Questions | সেফটি অফিসার ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/safety-officer-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/safety-officer-hse-interview-questions.php |
+| 🧮 Accounting Interview Questions | অ্যাকাউন্টিং ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/accounting-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/accounting-finance-interview-questions.php |
+| 🌾 Agriculture Interview Questions | কৃষি ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/agriculture-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/agriculture-interview-questions.php |
+| 🏛️ Architecture Interview Questions | আর্কিটেকচার ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/architecture-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/architecture-interview-questions.php |
+| 🚗 Automobile Interview Questions | অটোমোবাইল ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/automobile-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/automobile-engineering-interview-questions.php |
