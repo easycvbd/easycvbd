@@ -76,3 +76,24 @@ easycvbd, easy cv bd, cv maker bangladesh, free cv maker, bangla cv, resume buil
 **বাংলা সিভি আছে কি?** হ্যাঁ — https://easycvbd.com/bangla_cv.php
 
 **এখানে কি সোর্স কোড প্রকাশিত?** না। এই রিপোগুলো শুধু README-ভিত্তিক ডেমো/SEO গাইড; লাইভ টুল easycvbd.com-এ চলে।
+
+
+## Legal Document Generators / আইনি ডকুমেন্ট জেনারেটর
+
+Each legal generator has its own README-only demo repo (Bangla + English, no source code). / প্রতিটি লিগ্যাল জেনারেটরের নিজস্ব README-শুধু ডেমো রিপো আছে (বাংলা + ইংরেজি, সোর্স কোড নেই)।
+
+| Legal generator | আইনি জেনারেটর | GitHub demo repo | Live page |
+|---|---|---|---|
+| Denmohor Agreement | দেনমোহর চুক্তিপত্র | https://github.com/easycvbd/denmohor-agreement-bangladesh | https://easycvbd.com/legal/dhenmohor_agreement.php |
+| Divorce Notice Format Bangla | তালাকের নোটিশ ফরম্যাট | https://github.com/easycvbd/divorce-notice-format-bangla | https://easycvbd.com/legal/divorce_notice_format_bangla.php |
+| Employment Contract Template | চাকরির চুক্তিপত্র | https://github.com/easycvbd/employment-contract-template-bangladesh | https://easycvbd.com/legal/employment_contract_template.php |
+| Family Settlement Deed | পারিবারিক মীমাংসা চুক্তিপত্র | https://github.com/easycvbd/family-settlement-deed-bangladesh | https://easycvbd.com/legal/family_settlement_deed.php |
+| Freelance Contract | ফ্রিল্যান্স চুক্তিপত্র | https://github.com/easycvbd/freelance-contract-bangladesh | https://easycvbd.com/legal/freelance_contract.php |
+| Land Mortgage Agreement | জমি বন্ধক চুক্তিপত্র | https://github.com/easycvbd/land-mortgage-agreement-bangladesh | https://easycvbd.com/legal/land_mortgage_agreement.php |
+| Land Partition Deed Format | জমি বন্টননামা দলিল | https://github.com/easycvbd/land-partition-deed-format | https://easycvbd.com/legal/partition_deed_format.php |
+| Maintenance Deed Format Bangla | ভরণপোষণ চুক্তিপত্র | https://github.com/easycvbd/maintenance-deed-format-bangla | https://easycvbd.com/legal/maintenance_deed_format.php |
+| Name Correction Affidavit | নাম সংশোধন হলফনামা | https://github.com/easycvbd/name-correction-affidavit-bangladesh | https://easycvbd.com/legal/name_correction_affidavit_format.php |
+| Non-Disclosure Agreement (NDA) | গোপনীয়তা চুক্তিপত্র | https://github.com/easycvbd/non-disclosure-agreement-bangladesh | https://easycvbd.com/legal/non_disclosure_agreement.php |
+| Partition Deed Format Bangla | ওয়ারিশ বন্টননামা দলিল | https://github.com/easycvbd/partition-deed-format-bangla | https://easycvbd.com/legal/partition_deed_format_bangla.php |
+| Partnership Deed | অংশীদারি চুক্তিপত্র | https://github.com/easycvbd/partnership-deed-bangladesh | https://easycvbd.com/legal/partnership_deed.php |
+| Will Deed Format Bangla | অছিয়তনামা / উইল দলিল | https://github.com/easycvbd/will-deed-format-bangla | https://easycvbd.com/legal/will_deed_format_bangla.php |
