@@ -1,16 +1,78 @@
-## Hi there 👋
+# Easy CV BD — Free CV Maker Bangladesh | ইজি সিভি বিডি
 
-<!--
-**easycvbd/easycvbd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Easy CV BD (easycvbd.com) — free CV maker Bangladesh, Bangla CV, resume builder, cover letter, passport/govt photo & signature tools, ATS checker and free online tools for Bangladesh job seekers.**
 
-Here are some ideas to get you started:
+**Easy CV BD (easycvbd.com) — বাংলাদেশের চাকরিপ্রার্থীদের জন্য ফ্রি সিভি মেকার, বাংলা সিভি, রেজুমে বিল্ডার, কভার লেটার, পাসপোর্ট/সরকারি ছবি ও স্বাক্ষর টুল, ATS চেকার ও ফ্রি অনলাইন টুলস।**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👉 **Main website / মূল ওয়েবসাইট: https://easycvbd.com/**
+
+👉 **All free tools / সব ফ্রি টুল: https://easycvbd.com/tools.php**
+
+These GitHub repositories are public demo/SEO guides only (README only) — no source code, no copied site code. The live tools run on easycvbd.com.
+
+এই GitHub রিপোজিটরিগুলো শুধু পাবলিক ডেমো/SEO গাইড (শুধু README) — কোনো সোর্স কোড বা কপি করা সাইট কোড নেই। লাইভ টুল easycvbd.com-এ চলে।
+
+## A–Z Index / A–Z সূচি
+
+| Tool (English) | টুল (বাংলা) | GitHub demo repo | Live page |
+|---|---|---|---|
+| Application Letter Bangladesh | আবেদন পত্র বাংলাদেশ | https://github.com/easycvbd/application-letter-bangladesh | https://easycvbd.com/application-letter |
+| ATS CV Checker Bangladesh | ATS সিভি চেকার বাংলাদেশ | https://github.com/easycvbd/ats-cv-checker-bangladesh | https://easycvbd.com/tools/ats-checker.php |
+| Bangla CV Maker | বাংলা সিভি মেকার | https://github.com/easycvbd/bangla-cv-maker | https://easycvbd.com/bangla_cv.php |
+| Cover Letter Maker Bangladesh | কভার লেটার মেকার বাংলাদেশ | https://github.com/easycvbd/cover-letter-maker-bangladesh | https://easycvbd.com/tools/cover-letter-maker.php |
+| CV Format Bangladesh | সিভি ফরম্যাট বাংলাদেশ | https://github.com/easycvbd/cv-format-bangladesh | https://easycvbd.com/cv-format-bangladesh |
+| CV Maker Bangladesh | সিভি মেকার বাংলাদেশ | https://github.com/easycvbd/cv-maker-bangladesh | https://easycvbd.com/resume |
+| Free Online Tools Bangladesh | ফ্রি অনলাইন টুলস বাংলাদেশ | https://github.com/easycvbd/free-online-tools-bangladesh | https://easycvbd.com/tools.php |
+| Govt Photo & Signature Resizer | সরকারি ছবি ও স্বাক্ষর রিসাইজার | https://github.com/easycvbd/govt-photo-signature-resizer | https://easycvbd.com/tools/government-300x300-crop.php |
+| Interview Question Generator Bangladesh | ইন্টারভিউ প্রশ্ন জেনারেটর বাংলাদেশ | https://github.com/easycvbd/interview-question-generator-bangladesh | https://easycvbd.com/interview-question-generator/ |
+| Job Card Maker | জব কার্ড মেকার | https://github.com/easycvbd/job-card-maker | https://easycvbd.com/tools/job_card.php |
+| Legal Document Maker Bangladesh | আইনি ডকুমেন্ট মেকার বাংলাদেশ | https://github.com/easycvbd/legal-document-maker-bangladesh | https://easycvbd.com/legal/index.php |
+| Marriage Biodata Maker | বিয়ের বায়োডাটা মেকার | https://github.com/easycvbd/marriage-biodata-maker | https://easycvbd.com/marriage_biodata.php |
+| Normal CV Maker | সাধারণ সিভি মেকার | https://github.com/easycvbd/normal-cv-maker | https://easycvbd.com/normal_cv_bd.php |
+| Passport Size Photo Maker | পাসপোর্ট সাইজ ছবি মেকার | https://github.com/easycvbd/passport-size-photo-maker | https://easycvbd.com/tools/passport-size-crop.php |
+| Resume Tips Bangladesh | রেজুমে টিপস বাংলাদেশ | https://github.com/easycvbd/resume-tips-bangladesh | https://easycvbd.com/blog.php |
+| Smart CV Builder | স্মার্ট সিভি বিল্ডার | https://github.com/easycvbd/smart-cv-builder | https://easycvbd.com/smart_cv.php |
+
+## Also on GitHub / GitHub-এ আরও
+
+- https://github.com/easycvbd/job-card-maker-calculator
+- https://github.com/easycvbd/ats-cv-checker
+- https://github.com/easycvbd/interview-question-generator
+
+## Features (English)
+
+- Bangla and English CV/resume makers with live preview and PDF download
+- Cover letter, application letter and legal document formats
+- Passport photo, 300×300 govt photo and signature tools for online applications
+- ATS CV checker and interview question generator for job preparation
+- Marriage biodata, job/ID card maker and resume tips blog
+- Works on mobile and computer, no installation
+
+## ফিচারসমূহ (বাংলা)
+
+- লাইভ প্রিভিউ ও PDF ডাউনলোডসহ বাংলা ও ইংরেজি সিভি/রেজুমে মেকার
+- কভার লেটার, আবেদন পত্র ও আইনি ডকুমেন্ট ফরম্যাট
+- অনলাইন আবেদনের জন্য পাসপোর্ট ছবি, 300×300 সরকারি ছবি ও স্বাক্ষর টুল
+- চাকরির প্রস্তুতির জন্য ATS সিভি চেকার ও ইন্টারভিউ প্রশ্ন জেনারেটর
+- বিয়ের বায়োডাটা, জব/আইডি কার্ড মেকার ও রেজুমে টিপস ব্লগ
+- মোবাইল ও কম্পিউটারে চলে, ইনস্টল লাগে না
+
+## Keywords / কিওয়ার্ড
+
+easycvbd, easy cv bd, cv maker bangladesh, free cv maker, bangla cv, resume builder bd, cover letter maker, passport size photo, ats cv checker, সিভি মেকার বাংলাদেশ, ফ্রি সিভি তৈরি, বাংলা জীবন বৃত্তান্ত, কভার লেটার, পাসপোর্ট সাইজ ছবি, সরকারি চাকরির ছবি, ফ্রি অনলাইন টুলস
+
+## FAQ (English)
+
+**Where do I start?** Open https://easycvbd.com/ for CV makers, or https://easycvbd.com/tools.php for all free tools.
+
+**Bangla CV available?** Yes — https://easycvbd.com/bangla_cv.php
+
+**Is source code published here?** No. These repos are README-only demo/SEO guides; live tools run on easycvbd.com.
+
+## সাধারণ প্রশ্ন (বাংলা)
+
+**কোথা থেকে শুরু করবো?** সিভি মেকারের জন্য https://easycvbd.com/ বা সব ফ্রি টুলের জন্য https://easycvbd.com/tools.php খুলুন।
+
+**বাংলা সিভি আছে কি?** হ্যাঁ — https://easycvbd.com/bangla_cv.php
+
+**এখানে কি সোর্স কোড প্রকাশিত?** না। এই রিপোগুলো শুধু README-ভিত্তিক ডেমো/SEO গাইড; লাইভ টুল easycvbd.com-এ চলে।
