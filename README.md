@@ -161,3 +161,19 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 | 🖼️ Image Background Remover | ছবির ব্যাকগ্রাউন্ড রিমুভার | https://github.com/easycvbd/image-background-remover | https://easycvbd.com/tools/image-bg-remover.php |
 | 📄 Image to PDF Converter | ছবি থেকে PDF | https://github.com/easycvbd/image-to-pdf-converter | https://easycvbd.com/tools/image-to-pdf.php |
 | 🧾 Invoice Generator Bangladesh | ইনভয়েস জেনারেটর | https://github.com/easycvbd/invoice-generator-bangladesh | https://easycvbd.com/tools/invoice-generator.php |
+
+
+## 🛠️ Online Tools — Batch 3 / অনলাইন টুলস — ব্যাচ ৩
+
+| Tool | টুল | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🪪 BD NID Joiner | এনআইডি জয়েনার | https://github.com/easycvbd/bd-nid-joiner | https://easycvbd.com/tools/nid-joiner.php |
+| 🎯 JD to CV Matcher | জব ডেসক্রিপশন টু সিভি ম্যাচার | https://github.com/easycvbd/jd-to-cv-matcher | https://easycvbd.com/tools/jd-to-cv-matcher.php |
+| 🎂 Job Age Calculator Bangladesh | চাকরির বয়স ক্যালকুলেটর | https://github.com/easycvbd/job-age-calculator-bangladesh | https://easycvbd.com/tools/job-age-calculator.php |
+| 🧮 Multi Calculator | মাল্টি ক্যালকুলেটর | https://github.com/easycvbd/multi-calculator | https://easycvbd.com/tools/multi-calculator.php |
+| ✍️ Online Signature Pad | অনলাইন স্বাক্ষর প্যাড | https://github.com/easycvbd/online-signature-pad | https://easycvbd.com/tools/signature-pad.php |
+| 🛂 Passport to PDF Maker | পাসপোর্ট টু PDF | https://github.com/easycvbd/passport-to-pdf-maker | https://easycvbd.com/tools/passport-to-pdf.php |
+| 📄 PDF to Image Converter | PDF থেকে ছবি | https://github.com/easycvbd/pdf-to-image-converter | https://easycvbd.com/tools/pdf-to-image.php |
+| 📝 PDF to Word Converter | PDF থেকে Word | https://github.com/easycvbd/pdf-to-word-converter | https://easycvbd.com/tools/pdf-to-word.php |
+| 🎨 Poster Maker | পোস্টার মেকার | https://github.com/easycvbd/poster-maker | https://easycvbd.com/tools/poster-maker.php |
+| ✂️ Signature Remover | স্বাক্ষর রিমুভার | https://github.com/easycvbd/signature-remover | https://easycvbd.com/tools/signature-remover.php |
