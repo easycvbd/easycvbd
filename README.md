@@ -251,3 +251,19 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 | 🌾 Agriculture Interview Questions | কৃষি ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/agriculture-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/agriculture-interview-questions.php |
 | 🏛️ Architecture Interview Questions | আর্কিটেকচার ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/architecture-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/architecture-interview-questions.php |
 | 🚗 Automobile Interview Questions | অটোমোবাইল ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/automobile-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/automobile-engineering-interview-questions.php |
+
+
+## 🎤 Interview Questions — Batch 5 / ইন্টারভিউ প্রশ্ন — ব্যাচ ৫
+
+| Category | ক্যাটাগরি | GitHub demo repo | Live page |
+|---|---|---|---|
+| 💻 Computer Operator Interview Questions | কম্পিউটার অপারেটর ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/computer-operator-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/computer-operator-interview-questions.php |
+| 🎧 Customer Service Interview Questions | কাস্টমার সার্ভিস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/customer-service-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/customer-service-call-center-interview-questions.php |
+| 🩺 Doctor Interview Questions | ডাক্তার ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/doctor-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/doctor-medical-officer-interview-questions.php |
+| 🎨 Graphic Design Interview Questions | গ্রাফিক ডিজাইন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/graphic-design-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/graphic-design-interview-questions.php |
+| 🧑‍💼 HR Interview Questions | এইচআর ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/hr-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/hr-interview-questions.php |
+| 🛡️ Insurance Interview Questions | বীমা ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/insurance-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/insurance-interview-questions.php |
+| ⚖️ Law Interview Questions | আইন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/law-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/law-legal-interview-questions.php |
+| 👩‍⚕️ Nurse Interview Questions | নার্স ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/nurse-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/nurse-interview-questions.php |
+| 🏭 Production Interview Questions | প্রোডাকশন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/production-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/production-factory-management-interview-questions.php |
+| 📈 Promotion Interview Questions | প্রমোশন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/promotion-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/promotion-interview-questions.php |
