@@ -320,3 +320,16 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 | 🩺 Doctor CV Format | ডাক্তার সিভি ফরম্যাট | https://github.com/easycvbd/doctor-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=doctor-cv-format |
 | 🎨 Graphic Designer CV Format | গ্রাফিক ডিজাইনার সিভি ফরম্যাট | https://github.com/easycvbd/graphic-designer-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=graphic-designer-cv-format |
 | ⌨️ Data Entry Operator CV Format | ডেটা এন্ট্রি অপারেটর সিভি ফরম্যাট | https://github.com/easycvbd/data-entry-operator-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=data-entry-operator-cv-format |
+
+
+## 📄 Sector CV Formats — Batch 2 / সেক্টর সিভি ফরম্যাট — ব্যাচ ২
+
+| Category | ক্যাটাগরি | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🗂️ Office Assistant CV Format | অফিস সহকারী সিভি ফরম্যাট | https://github.com/easycvbd/office-assistant-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=office-assistant-cv-format |
+| 🚗 Driver CV Format | ড্রাইভার সিভি ফরম্যাট | https://github.com/easycvbd/driver-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=driver-cv-format |
+| 📐 Surveyor CV Format | সার্ভেয়ার সিভি ফরম্যাট | https://github.com/easycvbd/surveyor-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=surveyor-cv-format |
+| 🎧 Customer Service CV Format | কাস্টমার সার্ভিস সিভি ফরম্যাট | https://github.com/easycvbd/customer-service-cv-format-bangladesh | https://easycvbd.com/blog.php |
+| 👥 HR CV Format | এইচআর সিভি ফরম্যাট | https://github.com/easycvbd/hr-cv-format-bangladesh | https://easycvbd.com/blog/hr-cv-format-দিয়ে-এইচআর-চাকরির-জন্য-cv-লেখার-নিয়ম |
+| 💊 Pharmacist CV Format | ফার্মাসিস্ট সিভি ফরম্যাট | https://github.com/easycvbd/pharmacist-cv-format-bangladesh | https://easycvbd.com/blog.php |
+| 🧮 Accountant CV Format | অ্যাকাউন্ট্যান্ট সিভি ফরম্যাট | https://github.com/easycvbd/accountant-cv-format-bangladesh | https://easycvbd.com/blog.php |
