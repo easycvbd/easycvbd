@@ -267,3 +267,19 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 | 👩‍⚕️ Nurse Interview Questions | নার্স ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/nurse-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/nurse-interview-questions.php |
 | 🏭 Production Interview Questions | প্রোডাকশন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/production-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/production-factory-management-interview-questions.php |
 | 📈 Promotion Interview Questions | প্রমোশন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/promotion-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/promotion-interview-questions.php |
+
+
+## 🎤 Interview Questions — Batch 6 / ইন্টারভিউ প্রশ্ন — ব্যাচ ৬
+
+| Category | ক্যাটাগরি | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🔬 Research and Development Interview Questions | গবেষণা ও উন্নয়ন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/research-development-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/research-development-interview-questions.php |
+| 🌐 Web Developer Interview Questions | ওয়েব ডেভেলপার ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/web-developer-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/web-developer-interview-questions.php |
+| 💊 Pharma Interview Questions | ফার্মা ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/pharma-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/pharma-interview-questions.php |
+| 🏛️ BCS Interview Questions | বিসিএস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/bcs-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/bcs-interview-questions.php |
+| 🪖 Army Interview Questions | সেনাবাহিনী ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/army-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/army-interview-questions.php |
+| 👮 Police Interview Questions | পুলিশ ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/police-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/police-interview-questions.php |
+| 🛂 BGB Interview Questions | বিজিবি ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/bgb-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/bgb-interview-questions.php |
+| 🚆 Railway Interview Questions | রেলওয়ে ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/railway-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/railway-interview-questions.php |
+| 🚒 Fire Service Interview Questions | ফায়ার সার্ভিস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/fire-service-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/fire-service-interview-questions.php |
+| 🎖️ Ansar Interview Questions | আনসার ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/ansar-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/ansar-interview-questions.php |
