@@ -115,3 +115,33 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 | Bank Size Photo Crop | ব্যাংক সাইজ ছবি ক্রপ | https://github.com/easycvbd/bank-size-photo-crop | https://easycvbd.com/tools/bank-size-photo-crop.php |
 | BD Govt Experience Matrix | সরকারি চাকরির অভিজ্ঞতা ম্যাট্রিক্স | https://github.com/easycvbd/bd-gov-experience-matrix | https://easycvbd.com/tools/bd-gov-experience-matrix.php |
 | Doctor Seal Maker | ডাক্তার সিল মেকার | https://github.com/easycvbd/doctor-seal-maker-bangladesh | https://easycvbd.com/tools/bangladesh-biomedical-signature.php |
+
+
+---
+
+# 🇧🇩 Easy CV BD — All Demo Repos / সব ডেমো রিপো
+
+![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-README-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+
+> ✅ Public demo/SEO guide repos only — README only, no main/source code, no copied site code. Live tools run on **https://easycvbd.com/**
+> ✅ শুধু পাবলিক ডেমো/SEO গাইড রিপো — শুধু README, মূল/সোর্স কোড নেই, সাইটের কোড কপি নেই। লাইভ টুল চলে **https://easycvbd.com/**-এ
+
+## 📊 Repo Categories / রিপো ক্যাটাগরি
+
+| Category | ক্যাটাগরি | Live section | লাইভ সেকশন |
+|---|---|---|---|
+| 📄 CV & Resume Makers | সিভি ও রেজুমে মেকার | https://easycvbd.com/resume | সিভি তৈরি |
+| ⚖️ Legal Document Generators (18) | আইনি ডকুমেন্ট জেনারেটর (১৮) | https://easycvbd.com/legal/index.php | আইনি ফরম্যাট |
+| 🛠️ Free Online Tools | ফ্রি অনলাইন টুলস | https://easycvbd.com/tools.php | সব টুল |
+| 🎤 Interview Questions (66 categories) | ইন্টারভিউ প্রশ্ন (৬৬ ক্যাটাগরি) | https://easycvbd.com/interview-question-generator/ | প্রশ্ন ও টিপস |
+| ✍️ Career Blog & Sector CV Formats | ক্যারিয়ার ব্লগ ও সেক্টর সিভি ফরম্যাট | https://easycvbd.com/blog.php | ব্লগ গাইড |
+
+## ❓ How to use / কীভাবে ব্যবহার করবেন
+
+1. 🔎 Find your repo in the tables above. / উপরের টেবিলে আপনার রিপো খুঁজুন।
+2. 📖 Read the Bangla + English guide, features and FAQ. / বাংলা + ইংরেজি গাইড, ফিচার ও সাধারণ প্রশ্ন পড়ুন।
+3. 👉 Open the exact live page link and use the tool free in your browser. / সঠিক লাইভ পেজের লিংক খুলে ব্রাউজারেই ফ্রি টুল ব্যবহার করুন।
+
+## 🔑 Keywords / কিওয়ার্ড
+
+`easycvbd` · `easy cv bd` · `cv maker bangladesh` · `bangla cv maker` · `interview questions bangladesh` · `legal document format bangla` · `free online tools bd` · `সিভি মেকার` · `ইন্টারভিউ প্রশ্ন` · `আইনি ডকুমেন্ট ফরম্যাট`
