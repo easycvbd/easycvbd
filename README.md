@@ -203,3 +203,19 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 |---|---|---|---|
 | 🏦 Bank Interview Questions | ব্যাংক ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/bank-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/bank-interview-questions.php |
 | 🏛️ Govt Interview Questions | সরকারি ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/govt-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/government-job-interview-questions.php |
+
+
+## 🎤 Interview Questions — Batch 2 / ইন্টারভিউ প্রশ্ন — ব্যাচ ২
+
+| Category | ক্যাটাগরি | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🌱 Fresher Interview Questions | ফ্রেশার ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/fresher-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/fresher-interview-questions.php |
+| 🤝 NGO Interview Questions | এনজিও ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/ngo-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/ngo-interview-questions.php |
+| 👩‍🏫 Teacher Interview Questions | শিক্ষক ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/teacher-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/teacher-interview-questions.php |
+| 💼 Sales Interview Questions | সেলস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/sales-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/sales-interview-questions.php |
+| 💻 IT Interview Questions | আইটি ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/it-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/it-interview-questions.php |
+| ⚙️ Pharma Engineering Interview Questions | ফার্মা ইঞ্জিনিয়ারিং ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/pharma-engineering-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/pharma-engineering-interview-questions.php |
+| 💊 Pharma Marketing Interview Questions | ফার্মা মার্কেটিং ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/pharma-marketing-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/pharma-marketing-interview-questions.php |
+| 🔬 Pharma Microbiology Interview Questions | ফার্মা মাইক্রোবায়োলজি ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/pharma-microbiology-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/pharma-microbiology-lab-interview-questions.php |
+| 🏭 Pharma Production Interview Questions | ফার্মা প্রোডাকশন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/pharma-production-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/pharma-production-interview-questions.php |
+| 👕 Garments Interview Questions | গার্মেন্টস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/garments-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/garments-interview-questions.php |
