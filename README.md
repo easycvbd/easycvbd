@@ -219,3 +219,19 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 | 🔬 Pharma Microbiology Interview Questions | ফার্মা মাইক্রোবায়োলজি ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/pharma-microbiology-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/pharma-microbiology-lab-interview-questions.php |
 | 🏭 Pharma Production Interview Questions | ফার্মা প্রোডাকশন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/pharma-production-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/pharma-production-interview-questions.php |
 | 👕 Garments Interview Questions | গার্মেন্টস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/garments-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/garments-interview-questions.php |
+
+
+## 🎤 Interview Questions — Batch 3 / ইন্টারভিউ প্রশ্ন — ব্যাচ ৩
+
+| Category | ক্যাটাগরি | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🏗️ Civil Engineering Interview Questions | সিভিল ইঞ্জিনিয়ারিং ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/civil-engineering-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/civil-engineering-interview-questions.php |
+| ⚡ Electrical Engineering Interview Questions | ইলেকট্রিক্যাল ইঞ্জিনিয়ারিং ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/electrical-engineering-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/electrical-engineering-interview-questions.php |
+| 🔧 Mechanical Engineering Interview Questions | মেকানিক্যাল ইঞ্জিনিয়ারিং ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/mechanical-engineering-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/mechanical-engineering-interview-questions.php |
+| 🚚 Distribution Interview Questions | ডিস্ট্রিবিউশন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/distribution-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/distribution-interview-questions.php |
+| 📣 Marketing Interview Questions | মার্কেটিং ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/marketing-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/marketing-interview-questions.php |
+| 💊 Pharmacists Interview Questions | ফার্মাসিস্ট ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/pharmacists-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/pharmacists-interview-questions.php |
+| ✅ QC Interview Questions | QC ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/qc-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/qc-quality-control-interview-questions.php |
+| 📦 Warehouse Interview Questions | ওয়্যারহাউস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/warehouse-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/warehouse-interview-questions.php |
+| 🛠️ Technician Interview Questions | টেকনিশিয়ান ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/technician-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/technician-interview-questions.php |
+| 🗂️ Assistant Interview Questions | অ্যাসিস্ট্যান্ট ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/assistant-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/assistant-interview-questions.php |
