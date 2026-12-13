@@ -299,3 +299,24 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 | 🛃 Customs Interview Questions | কাস্টমস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/customs-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/customs-interview-questions.php |
 | 🧾 Tax Interview Questions | কর ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/tax-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/tax-interview-questions.php |
 | 📊 Audit Interview Questions | অডিট ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/audit-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/audit-interview-questions.php |
+
+
+## 🎤 Interview Questions — Batch 8 / ইন্টারভিউ প্রশ্ন — ব্যাচ ৮
+
+| Category | ক্যাটাগরি | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🏥 Health Assistant Interview Questions | স্বাস্থ্য সহকারী ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/health-assistant-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/health-assistant-interview-questions.php |
+| 📮 Post Office Interview Questions | ডাকঘর ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/post-office-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/post-office-interview-questions.php |
+| 🤝 Social Services Interview Questions | সমাজসেবা ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/social-services-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/social-services-interview-questions.php |
+| 🏘️ UP Secretary Interview Questions | ইউপি সচিব ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/up-secretary-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/up-secretary-interview-questions.php |
+
+## 📄 Sector CV Formats — Batch 1 / সেক্টর সিভি ফরম্যাট — ব্যাচ ১
+
+| Category | ক্যাটাগরি | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🛡️ Security Guard CV Format | সিকিউরিটি গার্ড সিভি ফরম্যাট | https://github.com/easycvbd/security-guard-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=security-guard-cv-format |
+| ⚡ Electrician CV Format | ইলেকট্রিশিয়ান সিভি ফরম্যাট | https://github.com/easycvbd/electrician-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=electrician-cv-format |
+| 👨‍🍳 Chef CV Format | শেফ সিভি ফরম্যাট | https://github.com/easycvbd/chef-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=chef-cv-format |
+| 🩺 Doctor CV Format | ডাক্তার সিভি ফরম্যাট | https://github.com/easycvbd/doctor-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=doctor-cv-format |
+| 🎨 Graphic Designer CV Format | গ্রাফিক ডিজাইনার সিভি ফরম্যাট | https://github.com/easycvbd/graphic-designer-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=graphic-designer-cv-format |
+| ⌨️ Data Entry Operator CV Format | ডেটা এন্ট্রি অপারেটর সিভি ফরম্যাট | https://github.com/easycvbd/data-entry-operator-cv-format-bangladesh | https://easycvbd.com/blog-details.php?slug=data-entry-operator-cv-format |
