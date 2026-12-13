@@ -97,3 +97,21 @@ Each legal generator has its own README-only demo repo (Bangla + English, no sou
 | Partition Deed Format Bangla | ওয়ারিশ বন্টননামা দলিল | https://github.com/easycvbd/partition-deed-format-bangla | https://easycvbd.com/legal/partition_deed_format_bangla.php |
 | Partnership Deed | অংশীদারি চুক্তিপত্র | https://github.com/easycvbd/partnership-deed-bangladesh | https://easycvbd.com/legal/partnership_deed.php |
 | Will Deed Format Bangla | অছিয়তনামা / উইল দলিল | https://github.com/easycvbd/will-deed-format-bangla | https://easycvbd.com/legal/will_deed_format_bangla.php |
+
+| Basa Vara Chuktipotro | বাসা ভাড়া চুক্তিপত্র | https://github.com/easycvbd/basa-vara-chuktipotro | https://easycvbd.com/legal/basa-vara-chuktipotro.php |
+| Birth Date Correction Affidavit | জন্ম তারিখ সংশোধন হলফনামা | https://github.com/easycvbd/birth-date-correction-affidavit-bangladesh | https://easycvbd.com/legal/birth_date_correction_affidavit.php |
+| Commercial Rent Agreement | বাণিজ্যিক ভাড়া চুক্তি | https://github.com/easycvbd/commercial-rent-agreement-bangladesh | https://easycvbd.com/legal/commercial_rent_agreement.php |
+| Court Marriage Affidavit | কোর্ট ম্যারেজ হলফনামা | https://github.com/easycvbd/court-marriage-affidavit-bangladesh | https://easycvbd.com/legal/court_marriage_affidavit.php |
+| Deed of Agreement for Sale (Bayna) | বায়না দলিল | https://github.com/easycvbd/deed-of-agreement-for-sale-bangladesh | https://easycvbd.com/legal/deed_of_agreement_for_sale.php |
+
+## Online Tools / অনলাইন টুলস
+
+Each tool has its own README-only demo repo (Bangla + English, no source code). / প্রতিটি টুলের নিজস্ব README-শুধু ডেমো রিপো আছে (বাংলা + ইংরেজি, সোর্স কোড নেই)।
+
+| Tool | টুল | GitHub demo repo | Live page |
+|---|---|---|---|
+| Bangla Phonetic Converter | বাংলা ফনেটিক কনভার্টার | https://github.com/easycvbd/bangla-phonetic-converter | https://easycvbd.com/tools/bangla_to_phonetic.php |
+| Bangla Poster Maker | বাংলা পোস্টার মেকার | https://github.com/easycvbd/bangla-poster-maker | https://easycvbd.com/tools/bangla_poster.php |
+| Bank Size Photo Crop | ব্যাংক সাইজ ছবি ক্রপ | https://github.com/easycvbd/bank-size-photo-crop | https://easycvbd.com/tools/bank-size-photo-crop.php |
+| BD Govt Experience Matrix | সরকারি চাকরির অভিজ্ঞতা ম্যাট্রিক্স | https://github.com/easycvbd/bd-gov-experience-matrix | https://easycvbd.com/tools/bd-gov-experience-matrix.php |
+| Doctor Seal Maker | ডাক্তার সিল মেকার | https://github.com/easycvbd/doctor-seal-maker-bangladesh | https://easycvbd.com/tools/bangladesh-biomedical-signature.php |
