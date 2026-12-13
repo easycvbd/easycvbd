@@ -283,3 +283,19 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 | 🚆 Railway Interview Questions | রেলওয়ে ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/railway-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/railway-interview-questions.php |
 | 🚒 Fire Service Interview Questions | ফায়ার সার্ভিস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/fire-service-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/fire-service-interview-questions.php |
 | 🎖️ Ansar Interview Questions | আনসার ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/ansar-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/ansar-interview-questions.php |
+
+
+## 🎤 Interview Questions — Batch 7 / ইন্টারভিউ প্রশ্ন — ব্যাচ ৭
+
+| Category | ক্যাটাগরি | GitHub demo repo | Live page |
+|---|---|---|---|
+| ⚓ Navy Interview Questions | নৌবাহিনী ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/navy-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/navy-interview-questions.php |
+| ✈️ Air Force Interview Questions | বিমান বাহিনী ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/air-force-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/air-force-interview-questions.php |
+| 🚢 Coast Guard Interview Questions | কোস্ট গার্ড ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/coast-guard-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/coast-guard-interview-questions.php |
+| 🔐 Jail Interview Questions | কারা ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/jail-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/jail-interview-questions.php |
+| 🌲 Forest Interview Questions | বন ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/forest-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/forest-interview-questions.php |
+| 🍚 Food Interview Questions | খাদ্য ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/food-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/food-interview-questions.php |
+| 🗺️ Land Office Interview Questions | ভূমি অফিস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/land-office-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/land-office-interview-questions.php |
+| 🛃 Customs Interview Questions | কাস্টমস ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/customs-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/customs-interview-questions.php |
+| 🧾 Tax Interview Questions | কর ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/tax-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/tax-interview-questions.php |
+| 📊 Audit Interview Questions | অডিট ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/audit-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/audit-interview-questions.php |
