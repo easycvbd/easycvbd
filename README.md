@@ -177,3 +177,29 @@ Each tool has its own README-only demo repo (Bangla + English, no source code). 
 | 📝 PDF to Word Converter | PDF থেকে Word | https://github.com/easycvbd/pdf-to-word-converter | https://easycvbd.com/tools/pdf-to-word.php |
 | 🎨 Poster Maker | পোস্টার মেকার | https://github.com/easycvbd/poster-maker | https://easycvbd.com/tools/poster-maker.php |
 | ✂️ Signature Remover | স্বাক্ষর রিমুভার | https://github.com/easycvbd/signature-remover | https://easycvbd.com/tools/signature-remover.php |
+
+
+## 🛠️ Online Tools — Batch 4 / অনলাইন টুলস — ব্যাচ ৪
+
+| Tool | টুল | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🖼️ Smart Image Converter | স্মার্ট ইমেজ কনভার্টার | https://github.com/easycvbd/smart-image-converter | https://easycvbd.com/tools/smart-image-converter.php |
+| ⌨️ Typing Test Bangla English | টাইপিং টেস্ট বাংলা ইংরেজি | https://github.com/easycvbd/typing-test-bangla-english | https://easycvbd.com/tools/typing-test.php |
+| 🧮 Wastage Calculator | ওয়েস্টেজ ক্যালকুলেটর | https://github.com/easycvbd/wastage-calculator | https://easycvbd.com/tools/wastage-calculator.php |
+| 📄 Word to PDF Converter | Word থেকে PDF | https://github.com/easycvbd/word-to-pdf-converter | https://easycvbd.com/tools/word-to-pdf.php |
+| 🍛 Mess Management Bangladesh | মেস ম্যানেজমেন্ট | https://github.com/easycvbd/mess-management-bangladesh | https://easycvbd.com/mess/index.php |
+
+## 📄 CV Formats / সিভি ফরম্যাট
+
+| Format | ফরম্যাট | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🏛️ Govt Job CV Format | সরকারি চাকরির সিভি | https://github.com/easycvbd/govt-job-cv-format | https://easycvbd.com/govt-job-cv-format |
+| 🏦 Bank Job CV Format | ব্যাংক চাকরির সিভি | https://github.com/easycvbd/bank-job-cv-format | https://easycvbd.com/bank-job-cv-format |
+| 🌱 Fresher CV Format | ফ্রেশার সিভি | https://github.com/easycvbd/fresher-cv-format | https://easycvbd.com/fresher-cv-format |
+
+## 🎤 Interview Questions — Batch 1 / ইন্টারভিউ প্রশ্ন — ব্যাচ ১
+
+| Category | ক্যাটাগরি | GitHub demo repo | Live page |
+|---|---|---|---|
+| 🏦 Bank Interview Questions | ব্যাংক ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/bank-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/bank-interview-questions.php |
+| 🏛️ Govt Interview Questions | সরকারি ইন্টারভিউ প্রশ্ন | https://github.com/easycvbd/govt-interview-questions-bangladesh | https://easycvbd.com/interview-question-generator/government-job-interview-questions.php |
